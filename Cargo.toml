@@ -1,0 +1,15 @@
+[workspace]
+
+[package]
+name = "stratafs"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+description = "StrataFS: the copy-on-write, Merkle-verified, self-healing, online-shrinkable successor to XFS"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
